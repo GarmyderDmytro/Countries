@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Блог мандрівника: нотатки та фотографії з різних країн">
+  <title>Блог мандрівника</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">Блог мандрівника</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#about">Про блог</a></li>
+          <li><a href="#countries">Країни</a></li>
+          <li><a href="#add-country">Додати країну</a></li>
+          <li><button id="theme-btn" class="theme-button" type="button">Темна тема</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Блог мандрівника</h1>
+        <p class="hero-text">
+          Тут я збираю короткі нотатки та фотографії з подорожей різними країнами.
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>Про блог</h2>
+        <div class="about-text">
+          <p>
+            Це невеликий блог про подорожі. Кожна картка в розділі «Країни» містить
+            фотографію та коротку нотатку про одну країну.
+          </p>
+          <p>
+            Нові країни додаються за мірою того, як з'являються нові поїздки та фото.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="countries" class="section section-gray">
+      <div class="container">
+        <h2>Країни</h2>
+
+        <div class="search-box">
+          <label for="search">Пошук</label>
+          <input class="field" id="search" type="text" placeholder="Назва країни або слово з нотатки">
+        </div>
+
+        <div class="cards" id="cards">
+
+          <article class="card">
+            <img class="card-image" src="images/italy.jpg" alt="Фото: Італія">
+            <div class="card-body">
+              <h3>Італія</h3>
+              <p>Країна давньої історії та смачної кухні. У Римі варто побачити Колізей, у Венеції — прогулятися каналами, а у Флоренції — зайти до картинних галерей. І обов'язково спробувати справжні пасту та піцу.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-image" src="images/france.jpg" alt="Фото: Франція">
+            <div class="card-body">
+              <h3>Франція</h3>
+              <p>Країна, з якої починається знайомство з мистецтвом і модою. Париж пропонує Ейфелеву вежу та Лувр, а у Провансі влітку цвітуть лавандові поля. На сніданок — свіжі круасани.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-image" src="images/spain.jpg" alt="Фото: Іспанія">
+            <div class="card-body">
+              <h3>Іспанія</h3>
+              <p>Тепла країна з яскравою атмосферою. У Барселоні вражають будівлі Гауді, зокрема Саграда Фамілія, а у Мадриді варто відвідати музей Прадо. Не пропустіть паелью та прогулянки пляжем.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-image" src="images/czechia.jpg" alt="Фото: Чехія">
+            <div class="card-body">
+              <h3>Чехія</h3>
+              <p>Невелика країна з казковими старими містами. Прага відома Карловим мостом, Староміською площею та Празьким градом. Особливо гарно тут ввечері, коли засвічуються ліхтарі.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-image" src="images/poland.jpg" alt="Фото: Польща">
+            <div class="card-body">
+              <h3>Польща</h3>
+              <p>Найближча сусідка України з цікавими містами. У Кракові — Ринкова площа та Вавельський замок, а у Варшаві — відновлене Старе місто. Чудове місце для поїздки на кілька днів.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-image" src="images/turkey.jpg" alt="Фото: Туреччина">
+            <div class="card-body">
+              <h3>Туреччина</h3>
+              <p>Країна, де зустрічаються Європа та Азія. У Стамбулі — Свята Софія та Блакитна мечеть, а у Каппадокії на світанку в небо здіймаються повітряні кулі. Варто спробувати турецький чай і баклаву.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="no-results" id="no-results" hidden>Нічого не знайдено. Спробуйте інше слово.</p>
+      </div>
+    </section>
+
+    <section id="add-country" class="section">
+      <div class="container">
+        <h2>Додати країну</h2>
+        <form class="add-form" id="add-form">
+
+          <div class="form-row">
+            <label for="country-name">Назва країни</label>
+            <input class="field" id="country-name" type="text" required>
+          </div>
+
+          <div class="form-row">
+            <label for="country-note">Коротка нотатка</label>
+            <textarea class="field" id="country-note" rows="4" required></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="country-photo">Фото (необов'язково)</label>
+            <input id="country-photo" type="file" accept="image/*">
+          </div>
+
+          <button class="button" type="submit">Додати картку</button>
+          <p class="form-message" id="form-message" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Блог мандрівника.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
